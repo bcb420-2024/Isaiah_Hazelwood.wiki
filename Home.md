@@ -7,3 +7,4 @@ My email address is [isaiah[dot]hazelwood[at]mail[dot]utoronto[dot]ca](mailto:is
 
 # Journal
 1. [Account Set Up](https://github.com/bcb420-2024/Isaiah_Hazelwood/wiki/Account-Set-Up)
+2. [Quiz Review](https://github.com/bcb420-2024/Isaiah_Hazelwood/wiki/Quiz-Review)
