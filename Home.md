@@ -1,1 +1,9 @@
-Welcome to the Isaiah Hazelwood BCB420 wiki!
+This is the BCB420 Course Wiki for Isaiah Hazelwood.
+
+# About Me
+I'm Isaiah Hazelwood, a 4th year student specializing in Bioinformatics and Computer Science. I'm currently developing genomic segmentation software with the Hoffman lab.
+
+My email address is [isaiah[dot]hazelwood[at]mail[dot]utoronto[dot]ca](mailto:isaiah.hazelwood@mail.utoronto.ca).
+
+# Journal
+
