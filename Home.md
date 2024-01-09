@@ -6,4 +6,4 @@ I'm Isaiah Hazelwood, a 4th year student specializing in Bioinformatics and Comp
 My email address is [isaiah[dot]hazelwood[at]mail[dot]utoronto[dot]ca](mailto:isaiah.hazelwood@mail.utoronto.ca).
 
 # Journal
-
+1. [Account Set Up](https://github.com/bcb420-2024/Isaiah_Hazelwood/wiki/Account-Set-Up)
