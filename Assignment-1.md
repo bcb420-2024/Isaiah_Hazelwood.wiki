@@ -1,0 +1,12 @@
+# Objective: Select a gene expression dataset and perform preprocessing as described in Assignment 1
+
+## Finding a gene expression dataset
+* I watched the lecture videos about selecting a dataset and took paper notes on their content. The important items are:
+  * Expression data can be collected using microarrays, bulk RNASeq, and single-cell RNASeq. The first only identifies expression of genes with matching designed probes, the second measures expression of all genes in a collection of many cells, and the third measures expression of all genes in each cell individually. RNASeq data is preferred here, as it contains enough data to perform analysis but not too much data where analysis becomes computationally infeasible. 
+  * GEO is a database of the results from many experimental RNASeq experiments. It contains many types of experiment records, so filter results to within the last 4 years, containing a supplementary txt file, containing data on humans, collected using expression by high throughput sequencing, and containing more than a minimum number of samples (generally 6). Read the publication associated with each dataset for more information.
+* I chose prostate cancer as a topic of interest, so searched GEO for that term and applied the filters as described. After examining several dataset and reading their papers, I chose the dataset for [Structure-guided design of a selective inhibitor of the methyltransferase KMT9 with cellular activity](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE235595). This paper examines a designed inhibitor of lysine methyltransferase 9 (KMT9) as a treatment to stop tumor cell division. It has 9 samples of RNASeq data from pancreatic cancer cells across three conditions (control, KMT9 inhibitor, non-functional KMT9 inhibitor control). In addition to the good number of samples and clear dataset labelling, it relates to my other interest in structure-based drug design.
+* From this dataset, I hope to replicate the analysis performed in the publication and further identify any possibly detrimental side-effects of the KMT9 inhibitor. While the paper shows the cells treated with KMT9 inhibitors had decreased expression of genes with a role in cell division, I want to determine if it also affects expression of unrelated genes which might limit its treatment usage.
+
+## Preprocessing the dataset
+* I watched the lecture videos about processing the data and mapping identifiers in R, and took paper notes on their content.
+* TODO: Perform the data preprocessing in R, then write the report.
