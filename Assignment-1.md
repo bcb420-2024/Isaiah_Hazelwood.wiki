@@ -9,4 +9,5 @@
 
 ## Preprocessing the dataset
 * I watched the lecture videos about processing the data and mapping identifiers in R, and took paper notes on their content.
+* Began writing the report by describing the dataset. Used `GEOquery` to access metadata, which was rendered within the report as part of a paragraph.
 * TODO: Perform the data preprocessing in R, then write the report.
