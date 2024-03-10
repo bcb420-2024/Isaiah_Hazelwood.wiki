@@ -11,3 +11,4 @@ My email address is [isaiah[dot]hazelwood[at]mail[dot]utoronto[dot]ca](mailto:is
 3. [Assignment 1](https://github.com/bcb420-2024/Isaiah_Hazelwood/wiki/Assignment-1)
 4. [Annotation Sources](https://github.com/bcb420-2024/Isaiah_Hazelwood/wiki/Annotation-Sources)
 5. [Using G:Profiler](https://github.com/bcb420-2024/Isaiah_Hazelwood/wiki/Using-G:Profiler)
+6. [Assignment 2](https://github.com/bcb420-2024/Isaiah_Hazelwood/wiki/Assignment-2)
