@@ -19,4 +19,13 @@ See the Assignment 2 report for more information on the analysis performed.
 * I visualized differential expression for both groups using a Volcano plot. I created heatmaps showing the top 500 differentially expressed transcripts in the KMI169 group, as showing all 7601 significant transcripts is impractical.
 
 ## Thresholded Over-Representation Analysis
-* TODO
+* I downloaded the latest version (v12) of the Pathway Commons archive in GMT form with HUGO gene IDs.
+* I used the gprofiler2 R package to query my significant genes against the Pathway Commons gene sets. I repeated with the overexpressed significant genes and underexpressed significant genes. 
+* I chose a 0.01 significance level, as many gene sets are being returned as significant.
+* The gene sets derived from the whole gene list is much smaller than the gene sets from the overexpressed and underexpressed gene lists. Future analysis will use the former.
+
+## Interpretation
+* The significant gene sets largely overlap with past publication claims that KMI169 affects cell cycle processes and is linked to processes involved in cancer.
+* The significant gene sets additionally identify RNA processing genes absent in past literature. These likely relate to KTM9's role in histone methylation.
+* The overexpressed gene sets are not related to cell cycle processes and are absent in past literature. Possible point for future examination.
+* Compiling the notebook was hindered by Ensembl requests timing out. There does not appear to be a method to increase the timeout delay, so waiting and trying again is the best option.
