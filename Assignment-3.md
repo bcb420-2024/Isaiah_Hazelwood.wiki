@@ -19,3 +19,5 @@ See the Assignment 3 report for more information on the analysis performed.
 * I sorted the transcripts by rank (log of p-value multiplied by sign of fold change), converted to gene name (keeping the best rank), and saved the ranked list to an `.rnk` file. 
 * I performed GSEA locally using that gene list and the PathwayCommons version 12 `.gmt` archive file. I used 2000 iterations, included all gene sets with size from 15 to 500, and all other options unchanged.
 * TODO: Discussion
+
+TODO: Next parts
