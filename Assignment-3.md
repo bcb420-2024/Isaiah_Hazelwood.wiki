@@ -17,7 +17,22 @@ See the Assignment 3 report for more information on the analysis performed.
 ## Non-thresholded Differential Expression Analysis
 * As discussed in the GSEA demo, I am unable to run the Docker computing environment containing GSEA. Thus, I chose to run GSEA locally and include its results in the report as screenshots.
 * I sorted the transcripts by rank (log of p-value multiplied by sign of fold change), converted to gene name (keeping the best rank), and saved the ranked list to an `.rnk` file. 
-* I performed GSEA locally using that gene list and the PathwayCommons version 12 `.gmt` archive file. I used 2000 iterations, included all gene sets with size from 15 to 500, and all other options unchanged.
-* TODO: Discussion
+* I performed GSEA locally using that gene list and the PathwayCommons version 12 `.gmt` archive file. I used 2000 iterations, included all gene sets with size from 15 to 500, and all other options unchanged. However, this later created problems because PathwayCommons gives the source URL in the name entry, which made interpretation difficult. Despite attempts to rename the gene sets, errors persisted later when using EnrichmentMap. As a result, I switched to using the Bader lab gene sets, using 1000 iterations (2000 caused too large memory and time use) and left all other options as before.
+* Using significance as below 0.01, the biological functions represented in the most significant gene sets are generally similar to the most significant gene sets in thresholded analysis of overexpressed and underexpressed genes. While some gene sets are absent and some new ones are present, the same major motifs are conserved
 
-TODO: Next parts
+## Enrichment Map Analysis
+* I generated the Enrichment Map network in Cytoscape using the EnrichmentMap app, using the same 0.01 threshold for significance.
+* Applying AutoAnnotate to detect clusters found many overlapping clusters in the gene network. The overexpressed gene sets form several distinct components while the underexpressed gene sets are connected in one larger component.
+* I created the "publication figure" by changing text size, cluster shading, and node location to make the labels most readable.
+* I created a summary map using the AutoAnnotate app, which treats clusters as nodes to show the largest biological groups.
+* The underexpressed gene clusters largely follow the biological patterns present in the most significant gene sets. The overexpressed gene clusters contain new terms related to organ development and non-prostate tissues. Wrote discussion and interpretation of these terms in Assignment 3.
+
+## Post Analysis with Prostate Cancer Gene Sets
+* I chose to perform post analysis as my additional interpretation, because KMI169 is intended to affect genes involved in prostate cancer.
+* I downloaded gene sets from the Molecular Signatures database. I also downloaded gene sets for cilia cancer and colon cancer, to determine if affected genes are common in all cancers or specific to prostate cancer.
+* I added the post analysis nodes using EnrichmentMap, using a Mann-Whitney two-sided test with 0.05 significance threshold. There were no common genes with cilia cancer, but both colon cancer and prostate cancer had common genes with the overexpressed organ development clusters. Interpretation in Assignment 3.
+
+## Final Thoughts
+* The final conclusions highlight the importance of biological experiments: interpreting this data found many hypotheses and potential mechanisms, but we cannot verify them without further experimentation
+* While I thought using different gene sets in Assignment 3 compared to Assignment 2 would greatly inhibit comparing results, I found there was minimal difficulty. This should be expected from good gene sets, as they should cover all biological areas and contain similar sets to represent the same biological trend.
+* I expected performing analysis outside of the report would simplify the process by reducing the documentation required, but it became a significant hassle because changing details could no longer be performed by re-running the report. While I am satisfied with the final figures and conclusions, I had to spend extra work to re-generate figures when realizing additional analyses I could have taken or minor details I should have changed (eg the legend on the publication figure).
